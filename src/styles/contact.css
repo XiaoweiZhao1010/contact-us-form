@@ -1,0 +1,157 @@
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid white;
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 16px;
+  background-color: hsl(0, 0%, 100%);
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.1);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.contact-p {
+  margin: 0;
+  margin-bottom: 8px;
+  font-size: 24px;
+  text-align: left;
+  font-weight: 600;
+}
+.name-inputs {
+  display: flex;
+  flex-direction: row;
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+  flex: 1;
+  margin-right: 10px;
+}
+.input-label {
+  text-align: left;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.input-input {
+  border: 1px solid hsl(0, 0%, 42%);
+  padding: 8px;
+  border-radius: 5px;
+}
+.query-type {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+.radio-input {
+  border: 1px solid hsl(0, 0%, 42%);
+  padding: 8px;
+  margin-right: 10px;
+  flex: 1;
+  border-radius: 5px;
+}
+.query-radio {
+  align-items: center;
+  margin-right: 10px;
+  color: hsl(148, 38%, 91%);
+}
+.query-label {
+  margin: 0 10px 10px 0;
+  font-size: 14px;
+}
+.radio-group {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 16px;
+}
+.textarea-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.textarea-container label {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+.textarea-container textarea {
+  border: 1px solid hsl(0, 0%, 42%);
+  border-radius: 5px;
+  resize: vertical;
+  margin-right: 10px;
+  min-height: 100px;
+}
+
+.submit-btn {
+  background-color: hsl(169, 82%, 27%);
+  color: white;
+  margin: 0 7px 0 3px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+.submit-button button:hover {
+  background-color: rgb(126, 132, 116);
+}
+
+.consent-text {
+  font-size: 14px;
+  margin-right: 10px;
+}
+.toast {
+  position: center;
+  top: 1rem;
+  right: 1rem;
+  width: 250px;
+  padding: 10px;
+  background-color: rgb(58, 69, 64);
+  color: white;
+  border-radius: 8px;
+  border: 1px solid hsl(0, 0%, 42%);
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  pointer-events: none; /* optional: clicks go through */
+}
+.toast-message-first {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.toast-message-second {
+  font-size: 13px;
+  font-weight: 600;
+}
+.error-message {
+  color: red;
+  text-align: left;
+  margin: 0px;
+}
+.error-consent {
+  color: red;
+  margin-top: -10px;
+}
+@media (max-width: 600px) {
+  .name-inputs {
+    flex-direction: column;
+  }
+  .input-container {
+    margin-right: 0;
+  }
+}
+@media (max-width: 400px) {
+  .contact-card {
+    padding: 15px;
+  }
+  .input-input,
+  .radio-input,
+  .textarea-container textarea {
+    padding: 6px;
+  }
+  .submit-button {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
